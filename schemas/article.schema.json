@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "required": ["headline", "source", "link", "published_date", "category", "summary"],
+  "properties": {
+    "headline": { "type": "string" },
+    "source": { "type": "string" },
+    "link": { "type": "string" },
+    "published_date": { "type": "string" },
+    "category": { "type": "string" },
+    "summary": { "type": "string" }
+  }
+}

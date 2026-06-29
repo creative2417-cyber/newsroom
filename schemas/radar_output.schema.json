@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "required": ["radar_status", "stories"],
+  "properties": {
+    "radar_status": { "type": "string" },
+    "stories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["rank", "headline", "source", "link", "summary", "why_it_matters", "category", "confidence"],
+        "properties": {
+          "rank": { "type": "number" },
+          "headline": { "type": "string" },
+          "source": { "type": "string" },
+          "link": { "type": "string" },
+          "summary": { "type": "string" },
+          "why_it_matters": { "type": "string" },
+          "category": { "type": "string" },
+          "confidence": { "type": "number" }
+        }
+      }
+    }
+  }
+}
